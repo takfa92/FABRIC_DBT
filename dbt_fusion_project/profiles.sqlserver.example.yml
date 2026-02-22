@@ -1,0 +1,15 @@
+dbt_fusion_project:
+  target: dev
+  outputs:
+    dev:
+      type: sqlserver
+      driver: "ODBC Driver 17 for SQL Server"
+      server: "{{ env_var('DBT_SQLSERVER_SERVER') }}"
+      port: 1433
+      database: "{{ env_var('DBT_SQLSERVER_DATABASE') }}"
+      schema: "dbo"
+      user: "{{ env_var('DBT_SQLSERVER_USER') }}"
+      password: "{{ env_var('DBT_SQLSERVER_PASSWORD') }}"
+      encrypt: false
+      trust_cert: true
+      threads: 4

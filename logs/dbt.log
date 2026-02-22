@@ -1,0 +1,9 @@
+==================== 2026-02-21T23:38:18.691717Z | 019c8291-7cbf-71a1-81a1-89f41676340c ====================
+23:38:18.691977 [info ]: Installing dbt project and profile setup
+23:38:18.732303 [info ]: Info Created .vscode/extensions.json with dbt extension recommendation
+23:38:18.732551 [info ]: Success Project created successfully!
+23:38:18.732584 [info ]: Info Project name: dbt_fusion_project
+23:38:18.732600 [info ]: Info Project directory: dbt_fusion_project
+23:38:20.763638 [info ]: 
+==================== Execution Summary =====================
+Finished 'init' successfully [2.1s]
